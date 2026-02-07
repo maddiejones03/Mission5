@@ -1,0 +1,23 @@
+@{
+    ViewData["Title"] = "Knitting Tutoring Calculator";
+}
+
+<h2>Knitting Tutoring Calculator</h2>
+<p>Enter hours for personalized lessons on stitches, patterns, and projects.</p>
+
+<form id="calcForm">
+    <div class="mb-3">
+        <label for="hours" class="form-label">Hours needed:</label>
+        <input type="number" class="form-control" id="hours" min="0.1" step="0.1" required />
+        <div class="form-text">Positive number only.</div>
+    </div>
+    <div class="mb-3">
+        <label class="form-label">My rate:</label>
+        <input type="text" class="form-control-plaintext" id="rate" value="$35 per hour" readonly />
+    </div>
+    <button type="button" id="calcBtn" class="btn btn-primary">Calculate Total</button>
+    <div id="output" class="mt-3 alert alert-success" style="display: none;"></div>
+</form>
+@section Scripts {
+    <script src="~/js/calculator.js"></script>
+}

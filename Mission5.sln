@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mission5", "Mission5\Mission5.csproj", "{0EE987F0-8B62-42E3-8913-E0EAB99111DB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0EE987F0-8B62-42E3-8913-E0EAB99111DB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0EE987F0-8B62-42E3-8913-E0EAB99111DB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0EE987F0-8B62-42E3-8913-E0EAB99111DB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0EE987F0-8B62-42E3-8913-E0EAB99111DB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
